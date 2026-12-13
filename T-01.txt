@@ -1,0 +1,12 @@
+Card: T-01
+Title: Executive Login & Dashboard
+
+As a bank executive,
+I want to log in with my username and password,
+So that I can access my dashboard securely.
+
+Acceptance Criteria:
+1. Executive can enter username and password.
+2. Correct login opens the executive dashboard.
+3. Wrong login shows an error message.
+4. Executive can log out.
