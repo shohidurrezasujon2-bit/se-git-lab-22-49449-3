@@ -1,0 +1,12 @@
+Card: T-02
+Title: Customer Registration & Account Opening
+
+As a bank executive,
+I want to register a customer and open an account,
+So that the customer can use banking services.
+
+Acceptance Criteria:
+1. Executive can enter customer information.
+2. Required fields cannot be empty.
+3. Executive can choose the account type.
+4. A unique account number is generated.
