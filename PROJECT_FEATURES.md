@@ -6,3 +6,9 @@
 
 \- Correct login opens the executive dashboard.
 
+\## T-02: Customer Registration \& Account Opening
+
+\- Bank executive can register a customer.
+
+\- A unique account number is generated.
+
